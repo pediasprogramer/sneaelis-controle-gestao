@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Isso garante que o Tailwind v4 carregue mesmo no motor padrão */
+:root {
+  --font-sans: ui-sans-serif, system-ui, sans-serif;
+}
